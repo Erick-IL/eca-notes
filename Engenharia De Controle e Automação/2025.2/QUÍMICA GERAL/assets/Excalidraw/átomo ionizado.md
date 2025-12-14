@@ -1,0 +1,33 @@
+---
+
+excalidraw-plugin: parsed
+tags: [excalidraw]
+
+---
+==⚠  Switch to EXCALIDRAW VIEW in the MORE OPTIONS menu of this document. ⚠== You can decompress Drawing data with the command palette: 'Decompress current Excalidraw file'. For more info check in plugin settings under 'Saving'
+
+
+# Excalidraw Data
+
+## Text Elements
+O íon é formado quando um átomo ou um grupo de átomos,
+                    ganha ou perde elétrons. ^E2OwC404
+
+%%
+## Drawing
+```compressed-json
+N4KAkARALgngDgUwgLgAQQQDwMYEMA2AlgCYBOuA7hADTgQBuCpAzoQPYB2KqATLZMzYBXUtiRoIACyhQ4zZAHoFAc0JRJQgEYA6bGwC2CgF7N6hbEcK4OCtptbErHALRY8RMpWdx8Q1TdIEfARcZgRmBShcZQUebQBGABZtAGYaOiCEfQQOKGZuAG1wMFAwMogSbggAUR4AeQoAYUSABkT0sshYRCqoLCgO8sxuZxTExP5ymBHEgHZtHgBWScgK
+
+EnVuRdmWhYBOXcT9xfj42fiADnOVqQRCZWlNluvrZWDuJ+KBKFI2AGsERpsfBsUhVADE8QQkMhg0gmlw2F+yh+Qg4xEBwNBEm+1mYcFwgVysIgADNCPh8ABlWBvCSCDzE5jfP4IADq60k3D4nwgTJ+/2pMFp6HplWuKPuHHC+TQ8WubHx2DU01lLQ+nQgyOEcAAksQZagCgBda4k8jZPXcDhCCnXQhorBVXAtYkotFS5gG622nlhBDELkANlmiTG
+
+iUWyx5jBY7C4svi3I10dYnAAcpwxNxdhHA9ndnKeYRmAARTJ9ANoEkEMLXTTCNHVYLZXJem34a5CODEXDl7inCOLFK7HjjRI8WbXIgcX5WtuTtiI/3cKv4Gs8vqYAYSOqoAC3nFQAEvUCSQfpcMQ2KgAI5CayX1BCfSoACHUAMV+Ej+fyM7V+ICCvu++hsMw1AADocKg0EwbBcFwco1iSLgqBfogpAAagQSHsyHDMNorqUAAKv0VQ7vuUHHqepDn
+
+g+t73leT5AR+qFCN+qC/nA/6AW+H5gZB8GCYJiEcMhrGoOhmHYbh+HEqeuSUoQRjiLw6rlPJUAAGK4Po5IqqgkYahuUAAIJEMocboMEJIDNc0ZQOYBBmXclnQAqxJ6LkuD2kwlpoN67Y8iCdz2gQJGbmRe4HlRZ4Xle9Fooxz68SB4lMZx3HMSB/FQUJeXQSJYloUwUn4DhPx4QRzxCO+ABK4RKSp3xCAgk4+QAErc9xbqg8QLIsxQAL7gCadC4H
+
+AcDUj2KmlF0khZCpEDdqQM6TAwhAIBQABCCJIm66JAiCvTkHh+KErZxQQNgIjnTqfT6NS/IAodWLoBCUIfYMV03TkUB3VkO2IlqqIHZix24mdv1fddpC3fdmnklSNKLaKAZrTDcNZI9LLssQGxoImkAY79/0PcyArI1UqPQz9uSk7VwiStKfbo7Tf33XUirKn2aqs7DJPw5wWk6Xpmx85j+iaULinKVyanffzdP3eFpnma51kXeUxNK1jUSkKZsN
+
+sBQ80XrOPpa2zpPVGiJmG8bIQVugBI/FQ4sC1ktsu0R8CLftX3MNgPwUgAGtwsznBOl0B0H+AAJrcHMuzaLMhmQEYbAGNws2QPQBAtX2Q1uzr+gMyDHoGhAftrciJAyypPDyzXxDUggcBi5dTcALJsAB1u4JowSOyua7lE3GJHWg2cQFtQKO5XyjwgAFDwpzULwq/rxOqA7IsACUxL1coNoElUpAL7gy8pE8vBX2vPC39v2h7xAheXdrUDY/8nMO
+
+Zwrbm5AZodIIHqg6Ug9plBZx5Dkfug9uDNVajybARA25oHgdcDgQC4GkBavKGqU4mrYIQK/codgABWCBsB5EpBguA3de4YIHkuSs1YEHlARA5RgREM74EgUZH2VNMiUNjB5IQTIDDex6P5OcPJgSLiHiw00PwHqCJ/pZYerDyj4FCKZIRnDuFm3wENcAg1+CknJOELOw1BpAA===
+```
+%%
